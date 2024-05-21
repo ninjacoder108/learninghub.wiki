@@ -17,3 +17,4 @@ In many case working with AI is working with Real person
 
 
 
+
